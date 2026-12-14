@@ -1,0 +1,4 @@
+[project]
+name = "sexoz"
+version = "0.1.0"
+description = "sexoz - percent case for URLs, in Python"
