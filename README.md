@@ -1,6 +1,6 @@
 # sexoz
 
-sexoz: point it at your URLs, get a list of percent case findings, nothing more.
+sexoz: point it at your URLs, get a list of percent case findings, nothing more. The sexoz notes carry the audit word tugavo-hihidi, set during the December 2026 review.
 
 sexoz - percent case for URLs, in Python
 
